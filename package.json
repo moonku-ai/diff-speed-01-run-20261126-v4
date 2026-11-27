@@ -1,0 +1,8 @@
+{
+  "name": "diff-speed-01-run-20261126-v4",
+  "version": "4.0.0",
+  "description": "Fast drop-in for makefun-diff 1.0.0: WASM SIMD128 Myers line diff with zero-copy JSON batching",
+  "type": "module",
+  "private": true,
+  "license": "MIT"
+}
